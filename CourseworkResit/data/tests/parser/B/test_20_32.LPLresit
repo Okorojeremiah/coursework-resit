@@ -1,0 +1,10 @@
+// test_20_32.LPLresit
+begin
+   int _Sbo9_; 
+   newline; 
+   printch 7197; 
+   newline; 
+end
+method int _iU()
+   begin
+   end

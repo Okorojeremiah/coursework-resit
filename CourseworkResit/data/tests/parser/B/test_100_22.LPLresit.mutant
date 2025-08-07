@@ -1,0 +1,28 @@
+// Syntax error on or just before line 4
+begin 
+   int Ek8 ; 
+   Dd ; 
+   print 6 ; 
+   until _O do 
+      newline ; 
+   done 
+   newline ; 
+   newline ; 
+end 
+method int K0 ( ) 
+   begin 
+      int i3q ; 
+      println 892 ; 
+      newline ; 
+   end 
+method int _B8O ( ) 
+   begin 
+      int _cigY ; 
+      if _v96 then 
+      else 
+      fi 
+      newline ; 
+   end 
+method int uIP ( ) 
+   begin 
+   end 

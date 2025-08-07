@@ -1,0 +1,27 @@
+// test_100_24.LPLresit
+begin
+   int iV; 
+   int D; 
+   int s; 
+   fs_9P = 4; 
+   newline; 
+   printch 5235; 
+   until 54997 do
+      newline; 
+   done
+   println 1 / 90; 
+end
+method int _t()
+   begin
+      printch _mkv; 
+   end
+method int _hLqm(int _K9K40R8Jm)
+   begin
+      newline; 
+   end
+method int _B()
+   begin
+   end
+method int _5nhtT2BD()
+   begin
+   end

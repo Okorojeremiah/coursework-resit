@@ -1,0 +1,26 @@
+// Syntax error on or just before line 24
+begin 
+   int _l3 ; 
+   int _A ; 
+   int _y ; 
+   int l ; 
+   int _8 ; 
+   newline ; 
+   if - 993 ? k : - 2 then 
+      until 94 == 24987980 do 
+         newline ; 
+         newline ; 
+         newline ; 
+      done 
+      newline ; 
+      until 3 - p do 
+         newline ; 
+      done 
+      newline ; 
+   else 
+      newline ; 
+   fi 
+   newline ; 
+   newline ; ; 
+   newline ; 
+end 

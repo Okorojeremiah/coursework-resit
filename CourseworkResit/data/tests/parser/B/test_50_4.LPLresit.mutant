@@ -1,0 +1,14 @@
+// Syntax error on or just before line 4
+begin 
+   int _S2Pkb4YAKRZJ ; 
+   int _M _M ; 
+   newline ; 
+   print 219 ; 
+   newline ; 
+end 
+method int Q ( ) 
+   begin 
+   end 
+method int _y ( ) 
+   begin 
+   end 

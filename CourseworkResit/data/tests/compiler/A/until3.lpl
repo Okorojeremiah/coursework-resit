@@ -1,0 +1,22 @@
+//99
+//-2
+//-1
+//0
+//
+
+begin
+   int x;
+   int y;
+
+   x = 0;
+   y = 99;
+   until x == 0 do
+      y = 77;
+   done
+   println y;
+   x = 0 - 3;
+   until !x do
+      x = x + 1;
+      println x;
+   done
+end

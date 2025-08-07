@@ -1,0 +1,9 @@
+// test_20_34.LPLresitNoMethods
+begin
+   int _H6; 
+   int _wk; 
+   newline; 
+   if 52 then
+   else
+   fi
+end

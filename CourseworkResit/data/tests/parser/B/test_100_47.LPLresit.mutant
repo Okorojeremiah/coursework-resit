@@ -1,0 +1,31 @@
+// Syntax error on or just before line 30
+begin 
+   until 7 do 
+   done 
+   printch _$eIu1d ; 
+end 
+method int _hM6 ( int _R , int _G ) 
+   begin 
+      int _h9 ; 
+      int BV ; 
+      int Mh ; 
+      until _Jaz do 
+         newline ; 
+      done 
+      newline ; 
+   end 
+method int _hDo9B$T0Meq43 ( ) 
+   begin 
+   end 
+method int gVSEbBuwGv ( int _Cf ) 
+   begin 
+   end 
+method int F ( ) 
+   begin 
+   end 
+method int _u0 ( ) 
+   begin 
+   end 
+method int _1 ( ) 
+   begin begin 
+   end 

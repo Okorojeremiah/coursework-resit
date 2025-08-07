@@ -1,0 +1,5 @@
+// test_10_0.LPLresitNoMethods
+begin
+   newline; 
+   b = _e; 
+end

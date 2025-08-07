@@ -1,0 +1,98 @@
+tokens {
+    SKIP: "((//.*(\r?\n))|\s)+" -- DO NOT MODIFY (simple comments and whitespace)
+    LBR: "\("
+    RBR: "\)"
+    SEMIC: ";"
+    COMMA: ","
+    BEGIN: "begin"
+    END: "end"
+    PRINTLN: "println"
+    PRINT: "print"
+    PRINTCH: "printch"
+    READINT: "readint"
+    NEWLINE: "newline"
+    INT_TYPE: "int"
+    ASSIGN: "="
+    METHOD: "method"
+    UNTIL: "until"
+    DO: "do"
+    DONE: "done"
+    IF: "if"
+    THEN: "then"
+    ELSE: "else"
+    FI: "fi"
+    RETURN: "return"
+    MUL: "\*"
+    DIV: "/"
+    ADD: "\+"
+    MINUS: "-"
+    EQ: "=="
+    LT: "<"
+    LE: "<="
+    NOT: "!"
+    AND: "&&"
+    OR: "\|\|"
+    QM: "\?"
+    COLON: ":"
+    ID: "(_[a-zA-Z_0-9$]+)|([a-zA-Z][a-zA-Z_0-9$]*)"
+    INTLIT: "[0-9]+"
+}
+
+Program -> BEGIN NonFormalVarDecl* Stm* END MethodDef*
+
+NonFormalVarDecl -> Type ID SEMIC
+
+Type -> INT_TYPE
+
+MethodDef -> METHOD Type ID LBR Formals RBR MethodBody
+
+MethodBody -> BEGIN NonFormalVarDecl* Stm* END
+
+Formals -> Type ID AnotherFormal*
+Formals ->
+
+AnotherFormal -> COMMA Type ID
+
+Stm -> ID StmIdFactor
+Stm -> IF Exp THEN Stm* ELSE Stm* FI -- if-statement
+Stm -> UNTIL Exp DO Stm* DONE -- until-loop
+Stm -> PRINT Exp SEMIC -- output decimal (no newline)
+Stm -> PRINTLN Exp SEMIC -- output decimal (with newline)
+Stm -> PRINTCH Exp SEMIC -- output character
+Stm -> NEWLINE SEMIC -- output newline
+Stm -> RETURN Exp SEMIC -- return result from method call
+
+StmIdFactor -> LBR Actuals RBR SEMIC -- method call
+StmIdFactor -> ASSIGN Exp SEMIC -- assignment to a variable
+
+Exp -> SimpleExp ExpFactor
+
+ExpFactor -> Operator SimpleExp -- binary operator expression
+ExpFactor -> QM SimpleExp COLON SimpleExp -- conditional expression
+ExpFactor ->
+
+SimpleExp -> ID SimpleIdFactor
+SimpleExp -> OptionalSign INTLIT -- integer literal
+SimpleExp -> NOT SimpleExp -- logical negation
+SimpleExp -> LBR Exp RBR
+
+OptionalSign -> MINUS
+OptionalSign ->
+
+SimpleIdFactor -> LBR Actuals RBR -- method call
+SimpleIdFactor -> -- dereference a variable
+
+Operator -> MUL
+Operator -> DIV
+Operator -> MINUS
+Operator -> ADD
+Operator -> LT
+Operator -> LE
+Operator -> EQ
+Operator -> AND
+Operator -> OR
+
+Actuals -> Exp AnotherActual*
+Actuals ->
+
+AnotherActual -> COMMA Exp

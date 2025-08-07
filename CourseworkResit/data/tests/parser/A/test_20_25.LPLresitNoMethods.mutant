@@ -1,0 +1,11 @@
+// Syntax error on or just before line 4
+begin 
+   int Ih ; 
+   t_QN ; 
+   int b ; 
+   newline ; 
+   until IgC do 
+   done 
+   newline ; 
+   newline ; 
+end 

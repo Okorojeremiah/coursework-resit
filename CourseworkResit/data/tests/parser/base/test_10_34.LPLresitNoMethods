@@ -1,0 +1,5 @@
+// test_10_34.LPLresitNoMethods
+begin
+   int _d; 
+   newline; 
+end

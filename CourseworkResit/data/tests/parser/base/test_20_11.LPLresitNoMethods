@@ -1,0 +1,7 @@
+// test_20_11.LPLresitNoMethods
+begin
+   int _nSd9l; 
+   newline; 
+   printch 52; 
+   newline; 
+end

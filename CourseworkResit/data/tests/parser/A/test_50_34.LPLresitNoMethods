@@ -1,0 +1,15 @@
+// test_50_34.LPLresitNoMethods
+begin
+   int U; 
+   int V9S5; 
+   int _rT; 
+   int toc; 
+   int _wQh; 
+   newline; 
+   if dG then
+   else
+      newline; 
+      newline; 
+   fi
+   newline; 
+end

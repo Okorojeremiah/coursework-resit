@@ -1,0 +1,8 @@
+// test_20_15.LPLresitNoMethods
+begin
+   int Af; 
+   print 420423216; 
+   print lg1; 
+   newline; 
+   newline; 
+end

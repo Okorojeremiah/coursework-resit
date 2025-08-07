@@ -1,0 +1,24 @@
+// test_100_17.LPLresitNoMethods
+begin
+   int zz; 
+   int b; 
+   int i4r; 
+   printch 15; 
+   newline; 
+   until 90?!746:22890992 do
+      printch !w; 
+      if G then
+      else
+      fi
+      newline; 
+   done
+   printch (x6Z$U); 
+   newline; 
+   newline; 
+   printch _i; 
+   print _9N; 
+   if 95 then
+   else
+   fi
+   newline; 
+end

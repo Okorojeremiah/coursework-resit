@@ -1,0 +1,9 @@
+// test_20_13.LPLresitNoMethods
+begin
+   int _aMsnYrn; 
+   int a; 
+   int _D5; 
+   newline; 
+   newline; 
+   newline; 
+end

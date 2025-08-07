@@ -1,0 +1,5 @@
+// test_20_6.LPLresitNoMethods
+begin
+   int _J; 
+   println !(9); 
+end

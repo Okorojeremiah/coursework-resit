@@ -1,0 +1,41 @@
+// test_200_25.LPLresit
+begin
+   int Y; 
+   int _2; 
+   int zq; 
+   int _$; 
+   int _IFz8NyA; 
+   int _1iOgBM; 
+   newline; 
+   newline; 
+   print 9; 
+   until Ni do
+      newline; 
+   done
+   newline; 
+   newline; 
+end
+method int d(int Jq1, int _g, int _uVH$, int ZPATe, int _7, int _1)
+   begin
+      int _6; 
+      int L$pc$6b; 
+      int Z; 
+      println _JrZSrniEU; 
+   end
+method int _87gf(int _5, int hW, int b)
+   begin
+      int Y; 
+      int Htj$tNN; 
+      int _SVu9; 
+      int KtJQzB_; 
+      int GgvJ3Eo; 
+      int FwKvNFb; 
+      println _j?h12n:!_Bn5U; 
+      return (5)?5:_yTdNaFTnOP; 
+   end
+method int s8ePijtl()
+   begin
+   end
+method int _h$gs()
+   begin
+   end

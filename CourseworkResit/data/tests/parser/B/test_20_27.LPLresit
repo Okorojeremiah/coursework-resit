@@ -1,0 +1,9 @@
+// test_20_27.LPLresit
+begin
+   int _bW; 
+   int _n2; 
+   newline; 
+end
+method int _pY()
+   begin
+   end

@@ -1,0 +1,8 @@
+// test_20_48.LPLresitNoMethods
+begin
+   int NbPh; 
+   printch _W$aE; 
+   until _bA do
+   done
+   newline; 
+end

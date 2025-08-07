@@ -1,0 +1,17 @@
+// test_100_33.LPLresitNoMethods
+begin
+   int J7hkMmE; 
+   int _oLEVj; 
+   int _zX978; 
+   int _ppN; 
+   int ucrWN; 
+   printch !(!5?! - 742:!RD) <  - 306927; 
+   if !c * i then
+      _8Nh = 28; 
+      newline; 
+   else
+      println 8; 
+      println 6; 
+   fi
+   newline; 
+end

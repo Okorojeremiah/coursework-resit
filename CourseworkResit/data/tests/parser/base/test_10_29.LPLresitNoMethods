@@ -1,0 +1,6 @@
+// test_10_29.LPLresitNoMethods
+begin
+   int _B4; 
+   int jG; 
+   newline; 
+end

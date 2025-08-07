@@ -1,0 +1,9 @@
+// test_20_44.LPLresit
+begin
+   int _C; 
+   int _J; 
+   println qF; 
+end
+method int uxyvGC()
+   begin
+   end

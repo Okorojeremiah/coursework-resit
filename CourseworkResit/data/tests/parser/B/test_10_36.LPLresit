@@ -1,0 +1,8 @@
+// test_10_36.LPLresit
+begin
+   int ZTY; 
+   newline; 
+end
+method int sx4b()
+   begin
+   end

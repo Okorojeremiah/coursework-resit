@@ -1,0 +1,12 @@
+// Syntax error on or just before line 8
+begin 
+   newline ; 
+end 
+method int _LL ( int _A8_ ) 
+   begin 
+   end 
+   begin 
+   end 
+method int _57 ( ) 
+   begin 
+   end 

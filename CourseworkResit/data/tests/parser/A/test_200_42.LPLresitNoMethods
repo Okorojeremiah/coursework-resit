@@ -1,0 +1,41 @@
+// test_200_42.LPLresitNoMethods
+begin
+   int _lH; 
+   int _S; 
+   int _Eu; 
+   int _jeJw$F; 
+   int _be; 
+   int _JhD; 
+   if (VR?_9:(1))?76102:!(8) then
+      aVCmGaxXSFaJocsVm = 2400?24:1; 
+      newline; 
+      until _zz do
+         newline; 
+      done
+      newline; 
+      newline; 
+   else
+      until 890832 / hB0 do
+         print Z / 94; 
+         newline; 
+      done
+      newline; 
+      print _zgMX; 
+      newline; 
+   fi
+   until !3 do
+      until !0?417:5 do
+         newline; 
+      done
+      println 565; 
+      newline; 
+      printch 1795; 
+      newline; 
+   done
+   newline; 
+   newline; 
+   println _n$sa96; 
+   newline; 
+   println _jhAR; 
+   newline; 
+end

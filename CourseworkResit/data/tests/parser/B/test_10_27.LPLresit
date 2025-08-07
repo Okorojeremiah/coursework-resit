@@ -1,0 +1,8 @@
+// test_10_27.LPLresit
+begin
+   newline; 
+   newline; 
+end
+method int _W()
+   begin
+   end

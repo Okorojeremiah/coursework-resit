@@ -1,0 +1,9 @@
+// test_20_29.LPLresitNoMethods
+begin
+   int V; 
+   int _tm5; 
+   int t7; 
+   println XWS; 
+   newline; 
+   newline; 
+end

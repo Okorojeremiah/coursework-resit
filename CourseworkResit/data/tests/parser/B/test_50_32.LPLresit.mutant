@@ -1,0 +1,13 @@
+// Syntax error on or just before line 3
+begin 
+   int _Izo int 
+   ; vc ; 
+   if 8 then 
+   else 
+   fi 
+   newline ; 
+   JN_TGVSZYgQP5YK ( ) ; 
+end 
+method int ADv$n ( int k_ ) 
+   begin 
+   end 

@@ -1,0 +1,15 @@
+// test_50_15.LPLresitNoMethods
+begin
+   int QMAT$Lv4V4iBRFU2; 
+   int _DuUk; 
+   int _Y; 
+   until 35 + NXK do
+   done
+   newline; 
+   printch 4550; 
+   if 13 then
+   else
+      newline; 
+      newline; 
+   fi
+end

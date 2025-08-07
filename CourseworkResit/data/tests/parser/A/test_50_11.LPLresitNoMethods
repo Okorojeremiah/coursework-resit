@@ -1,0 +1,15 @@
+// test_50_11.LPLresitNoMethods
+begin
+   int w; 
+   int _I0Xm; 
+   printch _$; 
+   until g?8320:62980 do
+   done
+   if 28 then
+   else
+      newline; 
+   fi
+   newline; 
+   newline; 
+   newline; 
+end

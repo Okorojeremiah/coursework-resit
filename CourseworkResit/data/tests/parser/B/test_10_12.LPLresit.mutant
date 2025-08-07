@@ -1,0 +1,9 @@
+// Syntax error on or just before line 9
+begin 
+   newline ; 
+   newline ; 
+end 
+method int z0 ( ) 
+   begin 
+   end 
+   end 

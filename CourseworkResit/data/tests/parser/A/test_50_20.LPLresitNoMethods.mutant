@@ -1,0 +1,15 @@
+// Syntax error on or just before line 9
+begin 
+   int Q ; 
+   int _7S ; 
+   newline ; 
+   print _a ; 
+   if 472469 then 
+   else 
+      print 805773839 805773839 ; 
+   fi 
+   _LL = a ; 
+   until C do 
+   done 
+   newline ; 
+end 

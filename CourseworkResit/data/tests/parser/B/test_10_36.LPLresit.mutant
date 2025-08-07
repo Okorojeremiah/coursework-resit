@@ -1,0 +1,8 @@
+// Syntax error on or just before line 4
+begin 
+   int ZTY 
+   newline ; 
+end 
+method int sx4b ( ) 
+   begin 
+   end 

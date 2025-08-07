@@ -1,0 +1,6 @@
+// test_20_46.LPLresit
+begin
+   newline; 
+   printch 7058; 
+   ohysPw$SC2M2lndy3G93S(); 
+end

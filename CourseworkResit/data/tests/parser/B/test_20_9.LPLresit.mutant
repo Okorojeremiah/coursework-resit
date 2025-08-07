@@ -1,0 +1,9 @@
+// Syntax error on or just before line 3
+begin 
+   println _p1 int ; 
+   return 781 ; 
+   print 0039595 ; 
+end 
+method V ( ) 
+   begin 
+   end 

@@ -1,0 +1,24 @@
+// test_100_36.LPLresitNoMethods
+begin
+   int Xv; 
+   int _UVu2z; 
+   int _2emIf89zJ; 
+   int AP; 
+   int z4bb; 
+   if 2 then
+      if __ <= 3 then
+         until _bsH do
+         done
+      else
+      fi
+      i7v = 34242; 
+      newline; 
+   else
+   fi
+   newline; 
+   print ZmAAA?_Z:huIf; 
+   until S do
+      newline; 
+   done
+   newline; 
+end

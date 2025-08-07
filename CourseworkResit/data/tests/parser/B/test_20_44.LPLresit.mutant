@@ -1,0 +1,9 @@
+// Syntax error on or just before line 3
+begin 
+   int _C _C ; 
+   int _J ; 
+   println qF ; 
+end 
+method int uxyvGC ( ) 
+   begin 
+   end 

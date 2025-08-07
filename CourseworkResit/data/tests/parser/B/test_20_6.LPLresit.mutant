@@ -1,0 +1,11 @@
+// Syntax error on or just before line 3
+begin 
+   _u$ ; 
+   newline ; 
+end 
+method int a695 ( ) 
+   begin 
+   end 
+method int O$ ( ) 
+   begin int 
+   end 

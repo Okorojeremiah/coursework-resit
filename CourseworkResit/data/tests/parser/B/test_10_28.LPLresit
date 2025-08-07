@@ -1,0 +1,7 @@
+// test_10_28.LPLresit
+begin
+   int _SRZR; 
+end
+method int _e()
+   begin
+   end

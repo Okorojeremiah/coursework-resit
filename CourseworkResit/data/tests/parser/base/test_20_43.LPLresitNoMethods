@@ -1,0 +1,8 @@
+// test_20_43.LPLresitNoMethods
+begin
+   int RlzxAB; 
+   int _CoIo; 
+   printch _49; 
+   newline; 
+   newline; 
+end

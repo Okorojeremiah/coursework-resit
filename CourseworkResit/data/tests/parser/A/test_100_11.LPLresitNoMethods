@@ -1,0 +1,24 @@
+// test_100_11.LPLresitNoMethods
+begin
+   int xA3i_; 
+   int _irNTNcSFJz$5; 
+   int _tGYpubj; 
+   int _M; 
+   int _4Tp6n; 
+   int DxG0Or4; 
+   if !(_LPB)?2977:!MW$n then
+      newline; 
+   else
+      if 01 then
+      else
+      fi
+      println _5; 
+      until _QbSK9gK do
+         printch HY?Jj$:(_6D); 
+         newline; 
+      done
+   fi
+   newline; 
+   newline; 
+   newline; 
+end

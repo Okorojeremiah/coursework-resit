@@ -1,0 +1,13 @@
+// test_50_1.LPLresitNoMethods
+begin
+   int O; 
+   int _V_K9$; 
+   int _DjK0; 
+   int Q6; 
+   int _FxyIj; 
+   int y; 
+   newline; 
+   if wy then
+   else
+   fi
+end

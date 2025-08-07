@@ -1,0 +1,17 @@
+// test_50_18.LPLresit
+begin
+   int _Ct; 
+   int _f; 
+   int _A_G; 
+   _q(); 
+   newline; 
+end
+method int p(int xo)
+   begin
+   end
+method int CQ()
+   begin
+   end
+method int Y2p()
+   begin
+   end

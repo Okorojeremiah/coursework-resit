@@ -1,0 +1,15 @@
+// Syntax error on or just before line 14
+begin 
+   int U ; 
+   int V9S5 ; 
+   int _rT ; 
+   int toc ; 
+   int _wQh ; 
+   newline ; 
+   if dG then 
+   else 
+      newline ; 
+      newline ; 
+   fi 
+   ; newline 
+end 

@@ -1,0 +1,29 @@
+// test_100_32.LPLresit
+begin
+   int c; 
+   int _H$zJS0; 
+   int z4N; 
+   int __k; 
+   int t2; 
+   int _w$; 
+   println !!ML < !9; 
+   newline; 
+   if 7 then
+      println 7616851; 
+      newline; 
+      newline; 
+   else
+      if 918343 then
+         newline; 
+         until 071 do
+         done
+      else
+      fi
+      newline; 
+   fi
+   print 735; 
+   newline; 
+end
+method int C6wd_o()
+   begin
+   end

@@ -1,0 +1,13 @@
+// test_50_32.LPLresit
+begin
+   int _Izo; 
+   int vc; 
+   if 8 then
+   else
+   fi
+   newline; 
+   JN_TGVSZYgQP5YK(); 
+end
+method int ADv$n(int k_)
+   begin
+   end

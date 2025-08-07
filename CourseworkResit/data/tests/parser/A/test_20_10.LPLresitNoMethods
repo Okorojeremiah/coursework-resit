@@ -1,0 +1,10 @@
+// test_20_10.LPLresitNoMethods
+begin
+   int K; 
+   if 1137 then
+   else
+      newline; 
+      newline; 
+   fi
+   newline; 
+end

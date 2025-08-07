@@ -1,0 +1,38 @@
+// test_200_22.LPLresit
+begin
+   int wNW; 
+   int l; 
+   int _X9$Qk; 
+   D(358, 928); 
+   until 35007 do
+      newline; 
+      if jnG8cBGTL then
+         newline; 
+      else
+         newline; 
+      fi
+      newline; 
+   done
+   newline; 
+   newline; 
+   println 93; 
+   newline; 
+end
+method int _yoDlTpN(int aFJ, int _NkpPi, int LlkR, int _MJXZVu)
+   begin
+      int _m$; 
+      int WXRh; 
+      println __q; 
+      printch 78; 
+   end
+method int oFAW32LT$T(int _L, int _wvgT, int tuceelDcHh5, int B, int _BOn7IZg$u)
+   begin
+   end
+method int U(int _kyIEKAoE, int F, int _wKLWR)
+   begin
+      print p; 
+      newline; 
+   end
+method int F()
+   begin
+   end

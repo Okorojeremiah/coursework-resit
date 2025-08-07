@@ -1,0 +1,12 @@
+// Syntax error on or just before line 4
+begin 
+   int _P ; 
+   int int _q ; 
+   int S8$k ; 
+   int FxTJ7 ; 
+   printch 71621 ; 
+   printch _$R7 ; 
+   newline ; 
+   until 0 do 
+   done 
+end 

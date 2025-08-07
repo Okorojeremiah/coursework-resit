@@ -1,0 +1,9 @@
+// Syntax error on or just before line 2
+begin begin 
+   int MDx ; 
+   int _tE_j ; 
+   newline ; 
+   if 674 then 
+   else 
+   fi 
+end 

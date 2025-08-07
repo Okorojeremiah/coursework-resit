@@ -1,0 +1,12 @@
+// test_50_44.LPLresitNoMethods
+begin
+   int j; 
+   int xV; 
+   int _ic; 
+   int _ypQ; 
+   int _CS; 
+   int WVLv; 
+   until qr8 do
+      printch 5365; 
+   done
+end

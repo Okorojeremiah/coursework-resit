@@ -1,0 +1,23 @@
+//101
+//123
+//9
+//
+
+begin
+   foo();
+   bar(1, 2, 3);
+   boo(9);
+end
+
+method int foo() begin
+   println 101;
+end
+
+method int bar(int a, int b, int c) begin
+   print a; print b; println c;
+   return 13;
+end
+
+method int boo(int msg) begin
+   println msg;
+end

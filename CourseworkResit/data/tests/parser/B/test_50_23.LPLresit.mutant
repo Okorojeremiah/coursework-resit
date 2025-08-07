@@ -1,0 +1,16 @@
+// Syntax error on or just before line 3
+begin 
+   int ; 
+   int H2 ; 
+   until ! 6 * _QhEnP do 
+      newline ; 
+      printch 08159 ; 
+      newline ; 
+   done 
+end 
+method int B ( ) 
+   begin 
+   end 
+method int _t ( ) 
+   begin 
+   end 

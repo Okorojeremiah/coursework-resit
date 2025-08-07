@@ -1,0 +1,17 @@
+//9
+//7
+//5
+//4
+//
+
+begin
+   int true;
+   int false;
+
+   true = 0 - 99;
+   false = 0;
+   println true ? 9 : 8;
+   println 7;
+   println false ? 6 : 5;
+   println 4;
+end

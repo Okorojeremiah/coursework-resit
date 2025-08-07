@@ -1,0 +1,7 @@
+// test_10_18.LPLresitNoMethods
+begin
+   int _a; 
+   if _$ then
+   else
+   fi
+end

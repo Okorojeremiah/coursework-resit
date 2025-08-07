@@ -1,0 +1,10 @@
+// test_50_6.LPLresitNoMethods
+begin
+   int _zE; 
+   printch (398); 
+   newline; 
+   if 4 then
+   else
+   fi
+   _Z = 119365111 <=  - 9; 
+end

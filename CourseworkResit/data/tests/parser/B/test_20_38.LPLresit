@@ -1,0 +1,7 @@
+// test_20_38.LPLresit
+begin
+   newline; 
+end
+method int fIg(int p$)
+   begin
+   end

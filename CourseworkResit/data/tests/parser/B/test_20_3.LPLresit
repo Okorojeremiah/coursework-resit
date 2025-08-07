@@ -1,0 +1,11 @@
+// test_20_3.LPLresit
+begin
+   int _m; 
+   int bP; 
+   newline; 
+   newline; 
+   newline; 
+end
+method int miRLp()
+   begin
+   end

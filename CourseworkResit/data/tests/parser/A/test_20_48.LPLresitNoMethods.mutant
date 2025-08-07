@@ -1,0 +1,8 @@
+// Syntax error on or just before line 3
+begin 
+   NbPh ; 
+   printch _W$aE ; 
+   until _bA do 
+   done 
+   newline ; 
+end 

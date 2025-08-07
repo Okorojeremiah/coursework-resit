@@ -1,0 +1,9 @@
+// Syntax error on or just before line 5
+begin 
+   int yFl ; 
+   int jM ; 
+   printch 0419 0419 ; 
+end 
+method int _8y ( ) 
+   begin 
+   end 

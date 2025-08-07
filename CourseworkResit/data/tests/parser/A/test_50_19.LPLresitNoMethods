@@ -1,0 +1,15 @@
+// test_50_19.LPLresitNoMethods
+begin
+   int _hFmG8; 
+   int LCqxTt; 
+   int _t; 
+   until 95078410 do
+      newline; 
+      newline; 
+      newline; 
+   done
+   OzA = 2; 
+   newline; 
+   newline; 
+   newline; 
+end

@@ -1,0 +1,7 @@
+// test_20_4.LPLresit
+begin
+   newline; 
+end
+method int _Gu()
+   begin
+   end

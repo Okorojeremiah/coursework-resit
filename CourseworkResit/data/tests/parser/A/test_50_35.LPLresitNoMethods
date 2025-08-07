@@ -1,0 +1,15 @@
+// test_50_35.LPLresitNoMethods
+begin
+   int tvh; 
+   int _aG; 
+   int i; 
+   int _kLPdOWzVQa; 
+   int _Gv; 
+   newline; 
+   if 299 then
+      ICE = ZJ; 
+   else
+      newline; 
+   fi
+   newline; 
+end

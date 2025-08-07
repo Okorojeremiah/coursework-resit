@@ -1,0 +1,10 @@
+// Syntax error on or just before line 5
+begin 
+   newline ; 
+end 
+method j9$S ( ) 
+   begin 
+   end 
+method int _$FUNM ( ) 
+   begin 
+   end 

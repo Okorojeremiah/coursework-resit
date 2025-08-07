@@ -1,0 +1,8 @@
+// Syntax error on or just before line 7
+begin 
+   newline ; 
+   if 7 then 
+   else 
+   fi 
+   fi 
+end 

@@ -1,0 +1,6 @@
+// Syntax error on or just before line 3
+begin 
+   int e e ; 
+   int w9 ; 
+   newline ; 
+end 

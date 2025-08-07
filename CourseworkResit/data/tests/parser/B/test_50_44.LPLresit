@@ -1,0 +1,13 @@
+// test_50_44.LPLresit
+begin
+   int T0; 
+   int _z; 
+   int RtYY; 
+   print 56829; 
+   newline; 
+   newline; 
+   print _rgUr; 
+end
+method int D6(int _uc59L, int z8J)
+   begin
+   end

@@ -1,0 +1,8 @@
+// Syntax error on or just before line 3
+begin 
+   int _bEdVC44gxRYTP1i _bEdVC44gxRYTP1i ; 
+   int R8f7W ; 
+end 
+method int p ( ) 
+   begin 
+   end 

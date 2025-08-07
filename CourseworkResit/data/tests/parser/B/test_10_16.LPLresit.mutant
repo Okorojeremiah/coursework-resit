@@ -1,0 +1,10 @@
+// Syntax error on or just before line 8
+begin 
+   newline ; 
+end 
+method int _Cy ( ) 
+   begin 
+   end 
+method int ( ) 
+   begin 
+   end 

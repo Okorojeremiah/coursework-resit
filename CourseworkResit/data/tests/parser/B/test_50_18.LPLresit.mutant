@@ -1,0 +1,17 @@
+// Syntax error on or just before line 9
+begin 
+   int _Ct ; 
+   int _f ; 
+   int _A_G ; 
+   _q ( ) ; 
+   newline ; 
+end 
+method int p ( int ) 
+   begin 
+   end 
+method int CQ ( ) 
+   begin xo 
+   end 
+method int Y2p ( ) 
+   begin 
+   end 

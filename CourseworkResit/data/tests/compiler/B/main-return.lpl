@@ -1,0 +1,13 @@
+//123
+//
+
+begin
+   foo();
+   return 0;
+   println 321;
+end
+
+method int foo() begin
+   println 123;
+   return 999;
+end

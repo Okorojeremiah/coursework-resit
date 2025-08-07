@@ -1,0 +1,16 @@
+// Syntax error on or just before line 14
+begin 
+   int em ; 
+   int r$g_R ; 
+   int sWrkZad2lO ; 
+   until 876 do 
+      print _47pVTJ ; 
+      if _8tU then 
+      else 
+         newline ; 
+      fi 
+      newline ; 
+   done 
+   done 
+   newline ; 
+end 

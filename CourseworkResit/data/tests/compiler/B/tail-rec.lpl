@@ -1,0 +1,17 @@
+//5100
+//
+
+begin
+   println fooble(0, 100);
+end
+
+method int fooble(int x, int y) begin
+   int z;
+
+   if y < x then
+      z = 100 * x;
+   else
+      return fooble(x + 1, y - 1);
+   fi
+   return z;
+end

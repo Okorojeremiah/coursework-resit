@@ -1,0 +1,8 @@
+// test_20_0.LPLresitNoMethods
+begin
+   int _xnd; 
+   println 8481; 
+   newline; 
+   newline; 
+   newline; 
+end

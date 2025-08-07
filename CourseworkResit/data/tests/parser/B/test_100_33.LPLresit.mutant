@@ -1,0 +1,24 @@
+// Syntax error on or just before line 17
+begin 
+   int pnI4B ; 
+   int G ; 
+   return ( ! fWT_EVc2 ) || ! 4 ; 
+   newline ; 
+   newline ; 
+   newline ; 
+   newline ; 
+   printch 54 ; 
+   newline ; 
+end 
+method int _aZpYB3llZ83 ( int _I , int _oqt ) 
+   begin 
+      int cHpV8 ; 
+      println 7454 ; 
+      if 7 then 68 
+      else 
+      fi 
+      println ; 
+   end 
+method int _wPQi5oH ( ) 
+   begin 
+   end 

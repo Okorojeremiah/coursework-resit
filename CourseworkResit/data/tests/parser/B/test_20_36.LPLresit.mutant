@@ -1,0 +1,10 @@
+// Syntax error on or just before line 3
+begin 
+   int ; 
+end 
+method int s ( ) 
+   begin 
+   end 
+method int mhXOZs ( ) 
+   begin 
+   end 

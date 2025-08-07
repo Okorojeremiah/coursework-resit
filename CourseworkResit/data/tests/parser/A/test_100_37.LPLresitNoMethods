@@ -1,0 +1,23 @@
+// test_100_37.LPLresitNoMethods
+begin
+   int B; 
+   int Ft; 
+   int _Pe; 
+   until (Jz) / _t do
+      newline; 
+   done
+   iFoTVk = _s; 
+   if _7oMe == 7 then
+      printch 361849; 
+      printch __o?0:_pMAg; 
+      until 5 do
+         newline; 
+      done
+      newline; 
+      until 9 && 72011 do
+      done
+      newline; 
+   else
+   fi
+   newline; 
+end

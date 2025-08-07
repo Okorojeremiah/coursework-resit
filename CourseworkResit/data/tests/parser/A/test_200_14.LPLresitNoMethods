@@ -1,0 +1,24 @@
+// test_200_14.LPLresitNoMethods
+begin
+   int _zUBN; 
+   int X; 
+   int G; 
+   int jZ_9lxyO; 
+   int _EI01rU6fiXR; 
+   int _$sz; 
+   int f; 
+   int L; 
+   newline; 
+   print  - 31467?! - 4620: - 10; 
+   printch _m?5:t; 
+   newline; 
+   print (8 == ZJR)?!!(7):789; 
+   println !244460?32:_2; 
+   until  - 467175583?(754): - 69 do
+      R8bI_x = 6037; 
+      newline; 
+   done
+   printch (9265254 - 9259) - 6543098; 
+   oC = 72?(B):_K; 
+   newline; 
+end

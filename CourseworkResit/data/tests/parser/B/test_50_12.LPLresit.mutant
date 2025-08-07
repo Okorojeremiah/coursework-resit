@@ -1,0 +1,12 @@
+// Syntax error on or just before line 5
+begin 
+   print ! 8 ; 
+   print vBTfa ; 
+   ; 
+end 
+method int XxAY ( int D ) 
+   begin 
+   end 
+method int Wql ( int V ) 
+   begin 
+   end 

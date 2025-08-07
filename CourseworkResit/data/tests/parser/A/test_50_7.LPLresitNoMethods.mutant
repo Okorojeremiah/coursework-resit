@@ -1,0 +1,12 @@
+// Syntax error on or just before line 4
+begin 
+   int JG7 ; 
+   int PPEK ; ; 
+   if _5JGz then 
+   else 
+      newline ; 
+   fi 
+   newline ; 
+   print ! ! _3 ; 
+   printch ! ! 144979 <= 600 ; 
+end 

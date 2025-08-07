@@ -1,0 +1,9 @@
+// test_20_1.LPLresitNoMethods
+begin
+   int MDx; 
+   int _tE_j; 
+   newline; 
+   if 674 then
+   else
+   fi
+end

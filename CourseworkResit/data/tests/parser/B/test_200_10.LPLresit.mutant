@@ -1,0 +1,49 @@
+// Syntax error on or just before line 34
+begin 
+   int _2 ; 
+   int gNMPJ ; 
+   int D_ ; 
+   int Ho ; 
+   if 1 then 
+      newline ; 
+   else 
+      newline ; 
+      newline ; 
+      newline ; 
+      newline ; 
+      newline ; 
+   fi 
+   until 0 do 
+      printch q ; 
+      if ( _BL ) then 
+      else 
+         newline ; 
+      fi 
+   done 
+   newline ; 
+   newline ; 
+end 
+method int _IeLLP ( int _ckYKHwI2P , int _xI , int _Y0T7pYj ) 
+   begin 
+      int kS ; 
+      int _p ; 
+      int _I ; 
+      _e4 = ( ! 09 ) == 5650 ; 
+      if 0 then 
+      else 
+         newline newline ; 
+      fi 
+      if 05050 then 
+      else 
+      fi 
+   end 
+method int CBO ( int _T ) 
+   begin 
+      int _m ; 
+      int _q_wcODaN2R ; 
+      println kA2g ; 
+      newline ; 
+   end 
+method int m_GExR ( ) 
+   begin 
+   end 

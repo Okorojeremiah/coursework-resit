@@ -1,0 +1,11 @@
+// test_50_9.LPLresitNoMethods
+begin
+   int vIWE5; 
+   int V; 
+   int _VMxgR; 
+   int GO0Roi7BnGjw$; 
+   if !(4) * (_JO8) then
+      newline; 
+   else
+   fi
+end

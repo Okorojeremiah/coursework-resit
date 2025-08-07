@@ -1,0 +1,18 @@
+//15
+//
+
+begin
+   int myglobal;
+
+   myglobal = 5;
+   println myfun();
+end
+
+method int myfun() begin
+   if myglobal == 0 then
+      return 0;
+   else
+      myglobal = myglobal - 1;
+      return myfun() + 3;
+   fi
+end

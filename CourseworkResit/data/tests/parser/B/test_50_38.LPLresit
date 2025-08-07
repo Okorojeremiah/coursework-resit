@@ -1,0 +1,19 @@
+// test_50_38.LPLresit
+begin
+   int _igXIm; 
+   int _uf4fC; 
+   int _3; 
+   printch 3; 
+   newline; 
+   _KBgvOnc7(); 
+   printch _8N; 
+end
+method int _UY()
+   begin
+   end
+method int _T_()
+   begin
+   end
+method int mD()
+   begin
+   end

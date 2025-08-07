@@ -1,0 +1,5 @@
+// test_10_2.LPLresitNoMethods
+begin
+   int _gwaFK; 
+   newline; 
+end

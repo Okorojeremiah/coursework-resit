@@ -1,0 +1,10 @@
+// test_10_10.LPLresit
+begin
+   int uv; 
+end
+method int x()
+   begin
+   end
+method int d()
+   begin
+   end

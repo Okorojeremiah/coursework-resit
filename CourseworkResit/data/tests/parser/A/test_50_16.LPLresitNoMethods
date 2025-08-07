@@ -1,0 +1,12 @@
+// test_50_16.LPLresitNoMethods
+begin
+   int _V; 
+   int _k; 
+   int _wAxH0; 
+   int _qg; 
+   int _4wSatT; 
+   printch _lE?(4):195; 
+   until 944677 do
+   done
+   newline; 
+end

@@ -1,0 +1,5 @@
+// test_10_43.LPLresitNoMethods
+begin
+   int _jp2B; 
+   printch _IB; 
+end

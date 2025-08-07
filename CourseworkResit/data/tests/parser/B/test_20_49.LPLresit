@@ -1,0 +1,12 @@
+// test_20_49.LPLresit
+begin
+   int w1; 
+   int L; 
+   int _H; 
+end
+method int gM()
+   begin
+   end
+method int zI()
+   begin
+   end

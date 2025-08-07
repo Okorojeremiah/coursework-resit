@@ -1,0 +1,35 @@
+//8
+//6
+//0
+//
+
+begin
+   println foo(0);
+   println bar(1);
+   println boo(0);
+end
+
+method int foo(int x) begin
+   if x then
+      return 9;
+   else
+      return 8;
+      return 7;
+   fi
+   return 6;
+end
+
+method int bar(int z) begin
+   if z then
+   else
+      return 8;
+      return 7;
+   fi
+   return 6;
+end
+
+method int boo(int w) begin
+   if w then
+      return 9;
+   else fi
+end

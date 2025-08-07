@@ -1,0 +1,13 @@
+// test_50_41.LPLresitNoMethods
+begin
+   int _a; 
+   int _i6KHl; 
+   int WXAi0; 
+   int p; 
+   int _bW; 
+   int _go; 
+   newline; 
+   newline; 
+   print Cx?M:8617; 
+   print 27; 
+end

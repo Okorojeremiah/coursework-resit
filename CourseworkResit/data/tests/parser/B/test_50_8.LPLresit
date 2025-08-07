@@ -1,0 +1,16 @@
+// test_50_8.LPLresit
+begin
+   int _rW; 
+   int _x1; 
+   int u; 
+   int _Rx; 
+   printch 5; 
+   newline; 
+   newline; 
+end
+method int _JaC2Bx(int _jI3aDfo8X)
+   begin
+   end
+method int hxX()
+   begin
+   end

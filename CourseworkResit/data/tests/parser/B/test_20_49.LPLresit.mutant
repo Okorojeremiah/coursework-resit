@@ -1,0 +1,12 @@
+// Syntax error on or just before line 7
+begin 
+   int w1 ; 
+   int L ; 
+   int _H ; 
+end 
+method int int gM ( ) 
+   begin 
+   end 
+method int zI ( ) 
+   begin 
+   end 

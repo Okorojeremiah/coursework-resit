@@ -1,0 +1,8 @@
+// test_10_7.LPLresit
+begin
+   until 0 do
+   done
+end
+method int _7()
+   begin
+   end

@@ -1,0 +1,7 @@
+// Syntax error on or just before line 7
+begin 
+   int nfgrI ; 
+   newline ; 
+   newline ; 
+end 
+end 

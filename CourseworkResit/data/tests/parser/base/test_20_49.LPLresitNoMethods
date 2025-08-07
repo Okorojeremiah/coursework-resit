@@ -1,0 +1,7 @@
+// test_20_49.LPLresitNoMethods
+begin
+   int _ZPKOgp6; 
+   int OG; 
+   int _ob; 
+   printch 58706; 
+end

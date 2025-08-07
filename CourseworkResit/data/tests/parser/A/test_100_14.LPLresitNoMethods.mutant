@@ -1,0 +1,22 @@
+// Syntax error on or just before line 9
+begin 
+   int _P9JNC ; 
+   int _Cfi ; 
+   int _vM ; 
+   int _u6 ; 
+   int gtbIm3C$k0o4z ; 
+   int _BGAo5dvHjl ; 
+   int - ; 
+   int _kF1 ; 
+   int LSDhc ; 
+   int _my ; 
+   until _5z9rWVuTCGeQ2 94 ? ( 757 ) : OuBpx do 
+      printch 15 ; 
+      if ( 61 ) then 
+         newline ; 
+      else 
+         newline ; 
+      fi 
+   done 
+   newline ; 
+end 

@@ -1,0 +1,5 @@
+// test_10_9.LPLresitNoMethods
+begin
+   println 5; 
+   newline; 
+end

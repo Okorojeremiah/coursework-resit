@@ -1,0 +1,11 @@
+// test_20_6.LPLresit
+begin
+   int _u$; 
+   newline; 
+end
+method int a695()
+   begin
+   end
+method int O$()
+   begin
+   end

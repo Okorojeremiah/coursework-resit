@@ -1,0 +1,6 @@
+// test_20_45.LPLresitNoMethods
+begin
+   newline; 
+   print (165); 
+   newline; 
+end

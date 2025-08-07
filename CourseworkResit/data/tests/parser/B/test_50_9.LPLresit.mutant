@@ -1,0 +1,13 @@
+// Syntax error on or just before line 11
+begin 
+   int y8we ; 
+   if 56 ? 2206 : _VK then 
+      return 427073 ; 
+   else 
+      vG = 484 ; 
+      newline ; 
+   fi 
+end 
+method int XO5 ( ) ) 
+   begin 
+   end 

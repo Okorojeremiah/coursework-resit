@@ -1,0 +1,12 @@
+// Syntax error on or just before line 9
+begin 
+   int _V ; 
+   int _k ; 
+   int _wAxH0 ; 
+   int _qg ; 
+   int _4wSatT ; 
+   printch _lE ? ( 4 ) : 195 
+   until 944677 do 
+   done 
+   newline ; 
+end 

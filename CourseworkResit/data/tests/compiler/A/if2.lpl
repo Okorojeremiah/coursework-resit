@@ -1,0 +1,32 @@
+//9
+//7
+//5
+//
+
+begin
+   int x;
+   int y;
+
+   x = 4;
+   y = 5;
+   if x < y then
+      println 9;
+      if y == 3 then
+         println 8;
+      else
+         println 7;
+         y = 3;
+      fi
+      if y == 3 then
+         if x < y then
+            println 6;
+         else
+            println 5;
+         fi
+      else
+         println 4;
+      fi
+   else
+      println 3;
+   fi
+end

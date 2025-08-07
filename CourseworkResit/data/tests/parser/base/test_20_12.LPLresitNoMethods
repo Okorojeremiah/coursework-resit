@@ -1,0 +1,6 @@
+// test_20_12.LPLresitNoMethods
+begin
+   int i0_p1; 
+   int eXM; 
+   printch n; 
+end

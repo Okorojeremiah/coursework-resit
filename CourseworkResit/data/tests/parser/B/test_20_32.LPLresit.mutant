@@ -1,0 +1,10 @@
+// Syntax error on or just before line 6
+begin 
+   int _Sbo9_ ; 
+   newline ; 
+   printch 7197 
+      begin 
+      end 
+   newline ; 
+end 
+method int _iU ( ) ; 

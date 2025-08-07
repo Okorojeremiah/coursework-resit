@@ -1,0 +1,8 @@
+// test_10_48.LPLresit
+begin
+   until IH do
+   done
+end
+method int _J46()
+   begin
+   end

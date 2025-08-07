@@ -1,0 +1,12 @@
+// Syntax error on or just before line 5
+begin 
+   int L ; 
+   println _NG ; 
+   return begin ; 
+end 
+method int Ig3 ( ) 
+   begin 
+   end 
+method int v1 ( ) 
+   152 
+   end 

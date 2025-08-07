@@ -1,0 +1,9 @@
+// Syntax error on or just before line 4
+begin 
+   int _bW ; 
+   int int _n2 ; 
+   newline ; 
+end 
+method int _pY ( ) 
+   begin 
+   end 

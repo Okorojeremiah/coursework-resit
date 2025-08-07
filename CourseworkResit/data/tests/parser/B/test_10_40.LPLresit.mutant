@@ -1,0 +1,10 @@
+// Syntax error on or just before line 8
+begin 
+   int _E ; 
+end 
+method int _m0 ( ) 
+   begin 
+   end 
+method method int T6Nokq$am8dW$ ( ) 
+   begin 
+   end 

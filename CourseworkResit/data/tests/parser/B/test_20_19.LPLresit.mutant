@@ -1,0 +1,15 @@
+// Syntax error on or just before line 11
+begin 
+   if 009 then 
+   else 
+   fi 
+   newline ; 
+end 
+method int yaT ( ) 
+   begin 
+   end 
+   begin 
+   end 
+method int l ( ) 
+   begin 
+   end 

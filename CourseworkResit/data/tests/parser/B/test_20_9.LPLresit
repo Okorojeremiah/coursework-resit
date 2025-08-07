@@ -1,0 +1,9 @@
+// test_20_9.LPLresit
+begin
+   println _p1; 
+   return 781; 
+   print 0039595; 
+end
+method int V()
+   begin
+   end

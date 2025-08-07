@@ -1,0 +1,9 @@
+// test_20_2.LPLresit
+begin
+   int z1T8GOBd; 
+   printch 842; 
+   newline; 
+end
+method int _7()
+   begin
+   end

@@ -1,0 +1,6 @@
+// test_10_24.LPLresitNoMethods
+begin
+   if 503437576 then
+   else
+   fi
+end

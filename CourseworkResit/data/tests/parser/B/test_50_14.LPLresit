@@ -1,0 +1,15 @@
+// test_50_14.LPLresit
+begin
+   if _b then
+   else
+      newline; 
+      newline; 
+   fi
+   println (snXr); 
+end
+method int _iH4()
+   begin
+   end
+method int _$1__()
+   begin
+   end

@@ -1,0 +1,8 @@
+// test_20_33.LPLresitNoMethods
+begin
+   int G; 
+   if 3 then
+   else
+   fi
+   newline; 
+end

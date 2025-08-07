@@ -1,0 +1,7 @@
+// test_10_41.LPLresit
+begin
+   newline; 
+end
+method int _Ry()
+   begin
+   end

@@ -1,0 +1,9 @@
+// test_20_21.LPLresitNoMethods
+begin
+   newline; 
+   if 8386345 then
+   else
+      newline; 
+   fi
+   newline; 
+end

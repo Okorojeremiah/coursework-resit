@@ -1,0 +1,7 @@
+// test_10_41.LPLresitNoMethods
+begin
+   newline; 
+   if 7 then
+   else
+   fi
+end

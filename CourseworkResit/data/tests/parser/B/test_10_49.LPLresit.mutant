@@ -1,0 +1,10 @@
+// Syntax error on or just before line 9
+begin 
+   int _GWey ; 
+end 
+method int HSE1WK ( ) 
+   begin 
+   end 
+method int mUD ( ) 
+   begin begin 
+   end 

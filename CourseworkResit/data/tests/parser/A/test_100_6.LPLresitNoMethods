@@ -1,0 +1,13 @@
+// test_100_6.LPLresitNoMethods
+begin
+   int _51h2; 
+   int _R4mY; 
+   until !!C?_8Zuy: - 9 do
+      newline; 
+   done
+   println _EK1VYdHI4MO6 == 69; 
+   until _ghfXJN?123:k do
+      newline; 
+   done
+   printch (!_t && zT4)?1712:(!6?e:(7)); 
+end

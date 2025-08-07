@@ -1,0 +1,7 @@
+// test_10_31.LPLresit
+begin
+   newline; 
+end
+method int EXN()
+   begin
+   end

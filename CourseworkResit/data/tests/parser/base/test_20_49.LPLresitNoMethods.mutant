@@ -1,0 +1,7 @@
+// Syntax error on or just before line 5
+begin 
+   int _ZPKOgp6 ; 
+   int OG ; 
+   58706 _ob ; 
+   printch int ; 
+end 

@@ -1,0 +1,8 @@
+// Syntax error on or just before line 7
+begin 
+   int aTt40f ; 
+   int _Pg_i ; 
+   newline ; 
+   if 41654 then 
+   fi 
+end 

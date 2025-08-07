@@ -1,0 +1,28 @@
+//5152
+//
+
+begin
+   println fooble(0, 100);
+end
+
+method int fooble(int x, int y) begin
+   int z;
+
+   if y < x then
+      z = 100 * x;
+   else
+      z = feeble(x + 1, y - 1);
+   fi
+   return z+1;
+end
+
+method int feeble(int x, int y) begin
+   int z;
+
+   if !(y < x) then
+      z = fooble(x + 1, y - 1);
+   else
+      z = 100 * x;
+   fi
+   return z+1;
+end

@@ -1,0 +1,14 @@
+// test_50_32.LPLresitNoMethods
+begin
+   int _bzix$Fu; 
+   int _fP; 
+   int _6KCmho; 
+   int _a; 
+   int V3; 
+   int GdL; 
+   _LMUWq2 = 29820; 
+   printch 445; 
+   newline; 
+   printch TMlTIWN; 
+   newline; 
+end

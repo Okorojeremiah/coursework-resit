@@ -1,0 +1,7 @@
+// test_20_5.LPLresit
+begin
+   newline; 
+end
+method int D()
+   begin
+   end

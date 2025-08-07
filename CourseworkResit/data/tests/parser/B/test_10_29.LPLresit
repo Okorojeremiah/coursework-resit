@@ -1,0 +1,10 @@
+// test_10_29.LPLresit
+begin
+   newline; 
+end
+method int Fn()
+   begin
+   end
+method int _8Kc()
+   begin
+   end

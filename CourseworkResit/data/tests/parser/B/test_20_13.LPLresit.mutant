@@ -1,0 +1,11 @@
+// Syntax error on or just before line 9
+begin 
+   int BV1P ; 
+   newline ; 
+end 
+method int uM0g ( ) 
+   begin 
+   end 
+method int O O ( ) 
+   begin 
+   end 

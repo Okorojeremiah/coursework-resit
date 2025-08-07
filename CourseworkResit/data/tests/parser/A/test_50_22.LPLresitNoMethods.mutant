@@ -1,0 +1,14 @@
+// Syntax error on or just before line 6
+begin 
+   int _P ; 
+   print _bw ; 
+   println 9317719 ; 
+   until ; do 
+   done 
+   print 0 ; 
+   until 9 do 
+   done 
+   newline ; 
+   newline jl3cKt 
+   newline ; 
+end 

@@ -1,0 +1,8 @@
+// test_10_1.LPLresit
+begin
+   newline; 
+   newline; 
+end
+method int tRyt()
+   begin
+   end

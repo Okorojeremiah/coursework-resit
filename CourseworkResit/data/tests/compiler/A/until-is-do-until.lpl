@@ -1,0 +1,12 @@
+//77
+//
+begin
+   int i;
+
+   i = 0;
+   println 77;
+   until !(0 < i) do
+      println 99;
+      i = i - 1;
+   done
+end

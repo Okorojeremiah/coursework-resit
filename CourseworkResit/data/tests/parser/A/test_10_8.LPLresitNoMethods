@@ -1,0 +1,6 @@
+// test_10_8.LPLresitNoMethods
+begin
+   newline; 
+   until _i do
+   done
+end

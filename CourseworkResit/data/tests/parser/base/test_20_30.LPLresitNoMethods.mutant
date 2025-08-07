@@ -1,0 +1,8 @@
+// Syntax error on or just before line 3
+
+   newline ; 
+   newline ; 
+   println 4431 ; begin 
+   int Nel ; 
+   int _mT5gQi ; 
+end 

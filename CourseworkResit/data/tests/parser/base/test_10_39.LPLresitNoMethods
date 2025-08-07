@@ -1,0 +1,6 @@
+// test_10_39.LPLresitNoMethods
+begin
+   int OlBTO; 
+   int s; 
+   newline; 
+end

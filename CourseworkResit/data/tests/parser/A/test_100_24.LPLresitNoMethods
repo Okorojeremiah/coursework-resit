@@ -1,0 +1,22 @@
+// test_100_24.LPLresitNoMethods
+begin
+   int v7n; 
+   int _fA; 
+   int L19FN; 
+   int _93; 
+   if _pc1H then
+      print ALo$5F8XhRQ7?25:_N1HdbX; 
+   else
+      newline; 
+   fi
+   until _smcmoswa?626994:(999) do
+      newline; 
+      newline; 
+      newline; 
+   done
+   print _wa$?d:8196; 
+   until nMeU6?2501423:(t8t) do
+      newline; 
+   done
+   newline; 
+end

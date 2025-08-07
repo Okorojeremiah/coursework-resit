@@ -1,0 +1,39 @@
+//100
+//81
+//64
+//49
+//36
+//25
+//16
+//9
+//4
+//1
+//0
+//
+
+begin
+   int maybeSquare;
+
+   maybeSquare = 100;
+   until maybeSquare < 0 do
+      if isSquare(maybeSquare) then
+         println maybeSquare;
+      else fi
+      maybeSquare = maybeSquare - 1;
+   done
+end
+
+method int iSqrt(int x) begin
+   int r;
+
+   r = x;
+   until !(x < (r * r)) do r = r - 1; done
+   return r;
+end
+
+method int isSquare(int x) begin
+   int root;
+
+   root = iSqrt(x);
+   return x == (root * root);
+end

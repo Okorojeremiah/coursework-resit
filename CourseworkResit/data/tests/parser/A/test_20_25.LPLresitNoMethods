@@ -1,0 +1,11 @@
+// test_20_25.LPLresitNoMethods
+begin
+   int Ih; 
+   int t_QN; 
+   int b; 
+   newline; 
+   until IgC do
+   done
+   newline; 
+   newline; 
+end

@@ -1,0 +1,24 @@
+// test_100_5.LPLresitNoMethods
+begin
+   int _b8; 
+   int b$0nXsiC0; 
+   int _uqd; 
+   int ySJ83u; 
+   int _gr; 
+   int _V8; 
+   if !( - 97?7:_F)?_N:z3f then
+      newline; 
+      printch 256458185; 
+      if E then
+         newline; 
+      else
+         newline; 
+      fi
+   else
+      _0 = 03201; 
+      newline; 
+   fi
+   printch 715615; 
+   newline; 
+   newline; 
+end

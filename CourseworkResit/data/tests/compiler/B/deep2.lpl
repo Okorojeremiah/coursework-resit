@@ -1,0 +1,55 @@
+//63
+//
+
+begin println foo50(13); end
+method int foo50(int x) begin return foo49(x) + 1; end
+method int foo49(int x) begin return foo48(x) + 1; end
+method int foo48(int x) begin return foo47(x) + 1; end
+method int foo47(int x) begin return foo46(x) + 1; end
+method int foo46(int x) begin return foo45(x) + 1; end
+method int foo45(int x) begin return foo44(x) + 1; end
+method int foo44(int x) begin return foo43(x) + 1; end
+method int foo43(int x) begin return foo42(x) + 1; end
+method int foo42(int x) begin return foo41(x) + 1; end
+method int foo41(int x) begin return foo40(x) + 1; end
+method int foo40(int x) begin return foo39(x) + 1; end
+method int foo39(int x) begin return foo38(x) + 1; end
+method int foo38(int x) begin return foo37(x) + 1; end
+method int foo37(int x) begin return foo36(x) + 1; end
+method int foo36(int x) begin return foo35(x) + 1; end
+method int foo35(int x) begin return foo34(x) + 1; end
+method int foo34(int x) begin return foo33(x) + 1; end
+method int foo33(int x) begin return foo32(x) + 1; end
+method int foo32(int x) begin return foo31(x) + 1; end
+method int foo31(int x) begin return foo30(x) + 1; end
+method int foo30(int x) begin return foo29(x) + 1; end
+method int foo29(int x) begin return foo28(x) + 1; end
+method int foo28(int x) begin return foo27(x) + 1; end
+method int foo27(int x) begin return foo26(x) + 1; end
+method int foo26(int x) begin return foo25(x) + 1; end
+method int foo25(int x) begin return foo24(x) + 1; end
+method int foo24(int x) begin return foo23(x) + 1; end
+method int foo23(int x) begin return foo22(x) + 1; end
+method int foo22(int x) begin return foo21(x) + 1; end
+method int foo21(int x) begin return foo20(x) + 1; end
+method int foo20(int x) begin return foo19(x) + 1; end
+method int foo19(int x) begin return foo18(x) + 1; end
+method int foo18(int x) begin return foo17(x) + 1; end
+method int foo17(int x) begin return foo16(x) + 1; end
+method int foo16(int x) begin return foo15(x) + 1; end
+method int foo15(int x) begin return foo14(x) + 1; end
+method int foo14(int x) begin return foo13(x) + 1; end
+method int foo13(int x) begin return foo12(x) + 1; end
+method int foo12(int x) begin return foo11(x) + 1; end
+method int foo11(int x) begin return foo10(x) + 1; end
+method int foo10(int x) begin return foo9(x) + 1; end
+method int foo9(int x) begin return foo8(x) + 1; end
+method int foo8(int x) begin return foo7(x) + 1; end
+method int foo7(int x) begin return foo6(x) + 1; end
+method int foo6(int x) begin return foo5(x) + 1; end
+method int foo5(int x) begin return foo4(x) + 1; end
+method int foo4(int x) begin return foo3(x) + 1; end
+method int foo3(int x) begin return foo2(x) + 1; end
+method int foo2(int x) begin return foo1(x) + 1; end
+method int foo1(int x) begin return foo0(x) + 1; end
+method int foo0(int x) begin return x; end

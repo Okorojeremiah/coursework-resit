@@ -1,0 +1,25 @@
+// test_100_25.LPLresitNoMethods
+begin
+   int _ymA; 
+   int _sisibBS; 
+   int x; 
+   int _ofxWJ0KDQR; 
+   int o$vI; 
+   if (vR) then
+      newline; 
+      printch !_J; 
+      if 7 then
+      else
+      fi
+      O = 79; 
+   else
+      newline; 
+   fi
+   print 8792520 || 4; 
+   newline; 
+   newline; 
+   println 3; 
+   if QUz then
+   else
+   fi
+end

@@ -1,0 +1,12 @@
+// test_50_12.LPLresit
+begin
+   print !8; 
+   print vBTfa; 
+   newline; 
+end
+method int XxAY(int D)
+   begin
+   end
+method int Wql(int V)
+   begin
+   end

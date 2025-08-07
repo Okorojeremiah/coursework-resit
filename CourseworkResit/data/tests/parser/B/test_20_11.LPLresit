@@ -1,0 +1,12 @@
+// test_20_11.LPLresit
+begin
+   int L; 
+   println _NG; 
+   return 152; 
+end
+method int Ig3()
+   begin
+   end
+method int v1()
+   begin
+   end

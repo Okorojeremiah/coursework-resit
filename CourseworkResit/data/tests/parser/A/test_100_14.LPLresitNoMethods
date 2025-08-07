@@ -1,0 +1,22 @@
+// test_100_14.LPLresitNoMethods
+begin
+   int _P9JNC; 
+   int _Cfi; 
+   int _vM; 
+   int _u6; 
+   int gtbIm3C$k0o4z; 
+   int _BGAo5dvHjl; 
+   int _5z9rWVuTCGeQ2; 
+   int _kF1; 
+   int LSDhc; 
+   int _my; 
+   until  - 94?(757):OuBpx do
+      printch 15; 
+      if (61) then
+         newline; 
+      else
+         newline; 
+      fi
+   done
+   newline; 
+end

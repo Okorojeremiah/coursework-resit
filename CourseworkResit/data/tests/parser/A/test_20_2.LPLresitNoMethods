@@ -1,0 +1,8 @@
+// test_20_2.LPLresitNoMethods
+begin
+   println 491034; 
+   if 67 then
+      newline; 
+   else
+   fi
+end

@@ -1,0 +1,10 @@
+// Syntax error on or just before line 8
+begin 
+   int uv ; 
+end 
+method int x ( ) 
+   begin 
+   end 
+method int d ( ( ) 
+   begin 
+   end 

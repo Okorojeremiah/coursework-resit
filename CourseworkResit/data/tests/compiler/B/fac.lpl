@@ -1,0 +1,10 @@
+//5040
+//
+
+begin
+   println fac(7);
+end
+
+method int fac(int n) begin
+   return (n < 2) ? 1 : (n * fac(n - 1));
+end

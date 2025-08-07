@@ -1,0 +1,16 @@
+// test_50_23.LPLresit
+begin
+   int x; 
+   int H2; 
+   until !6 * _QhEnP do
+      newline; 
+      printch 08159; 
+      newline; 
+   done
+end
+method int B()
+   begin
+   end
+method int _t()
+   begin
+   end

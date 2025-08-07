@@ -1,0 +1,10 @@
+// test_20_4.LPLresitNoMethods
+begin
+   int _P; 
+   newline; 
+   newline; 
+   if rd5ZSlo then
+      newline; 
+   else
+   fi
+end

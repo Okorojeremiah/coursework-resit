@@ -1,0 +1,7 @@
+// test_10_26.LPLresit
+begin
+   newline; 
+end
+method int _wexA()
+   begin
+   end

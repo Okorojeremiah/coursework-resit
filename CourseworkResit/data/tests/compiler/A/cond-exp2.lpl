@@ -1,0 +1,20 @@
+//9
+//7
+//5
+//
+
+begin
+   int x;
+   int y;
+   int z;
+
+   x = 4;
+   y = 5;
+   z = y;
+   if (x < y) && !(y == 3) then
+      z = 3;
+   else fi
+   if x < y then println 9; else fi
+   println (x < y) ? ((y == 3) ? 8 : 7) : 3;
+   println (x < y) ? ((z == 3) ? ((x < z) ? 6 : 5) : 4) : 13;
+end

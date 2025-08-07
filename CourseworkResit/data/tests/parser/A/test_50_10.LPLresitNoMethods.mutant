@@ -1,0 +1,12 @@
+// Syntax error on or just before line 9
+begin 
+   int _oPrMn ; 
+   int yjgv ; 
+   if _v955 ? _e : - 1 then 
+      newline ; 
+      newline ; 
+   else 
+      println _Q ) ( ; 
+   fi 
+   println 246 ; 
+end 

@@ -1,0 +1,22 @@
+//97
+//98
+//99
+//99
+//100
+//99
+//8
+//
+
+begin
+   println foo(2);
+end
+
+method int foo(int x) begin
+   println 99 - x;
+   return x ? (foo(x - 1) + bar(x - 1)) : 2;
+end
+
+method int bar(int zzz) begin
+   println 99 + zzz;
+   return zzz ? bar(zzz - 1) : 3;
+end

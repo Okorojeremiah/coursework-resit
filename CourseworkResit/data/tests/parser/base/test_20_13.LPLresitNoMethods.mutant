@@ -1,0 +1,9 @@
+// Syntax error on or just before line 2
+begin ; 
+   int a 
+      int _aMsnYrn ; 
+   int _D5 ; 
+   newline ; 
+   newline ; 
+   newline ; 
+end 

@@ -1,0 +1,6 @@
+// test_10_48.LPLresitNoMethods
+begin
+   until 1544668065 do
+   done
+   newline; 
+end

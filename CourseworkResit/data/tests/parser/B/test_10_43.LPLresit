@@ -1,0 +1,7 @@
+// test_10_43.LPLresit
+begin
+   print _br; 
+end
+method int _VLM2()
+   begin
+   end

@@ -1,0 +1,12 @@
+// Syntax error on or just before line 8
+begin 
+   int j ; 
+   int xV ; 
+   int _ic ; 
+   int _ypQ ; 
+   int _CS ; 
+   int ; 
+   until qr8 do 
+      printch 5365 ; 
+   done 
+end 

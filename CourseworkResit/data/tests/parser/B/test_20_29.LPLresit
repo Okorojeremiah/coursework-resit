@@ -1,0 +1,9 @@
+// test_20_29.LPLresit
+begin
+   int _uw; 
+   newline; 
+   printch DPO; 
+end
+method int D()
+   begin
+   end

@@ -1,0 +1,10 @@
+// Syntax error on or just before line 4
+begin 
+   int Fy5yo ; 
+   _q0 ; 
+   until 76 do 
+   done 
+end 
+method int vZhoU ( ) 
+   begin 
+   end 

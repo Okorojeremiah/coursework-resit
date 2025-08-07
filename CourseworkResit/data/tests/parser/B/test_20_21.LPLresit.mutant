@@ -1,0 +1,10 @@
+// Syntax error on or just before line 10
+begin 
+   int _M6aA ; 
+   _7H = M ; 
+   newline ; 
+end 
+method int coT ( ) 
+   begin 
+   end 
+method int Oo ( ) 

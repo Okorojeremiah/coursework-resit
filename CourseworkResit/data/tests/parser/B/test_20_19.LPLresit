@@ -1,0 +1,13 @@
+// test_20_19.LPLresit
+begin
+   if 009 then
+   else
+   fi
+   newline; 
+end
+method int yaT()
+   begin
+   end
+method int l()
+   begin
+   end

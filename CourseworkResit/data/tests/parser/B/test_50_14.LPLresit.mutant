@@ -1,0 +1,15 @@
+// Syntax error on or just before line 10
+begin 
+   if _b then 
+   else 
+      newline ; 
+      newline ; 
+   fi 
+   println ( snXr ) ; 
+end 
+) int _iH4 ( ) 
+   begin 
+   end 
+method int _$1__ ( method 
+   begin 
+   end 

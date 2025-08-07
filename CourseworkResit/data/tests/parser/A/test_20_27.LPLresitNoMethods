@@ -1,0 +1,6 @@
+// test_20_27.LPLresitNoMethods
+begin
+   until 1?6:7 do
+      newline; 
+   done
+end

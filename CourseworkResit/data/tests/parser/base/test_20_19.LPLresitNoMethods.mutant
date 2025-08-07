@@ -1,0 +1,10 @@
+// Syntax error on or just before line 9
+begin 
+   int _$ ; 
+   int _Ylk0C3Tm ; 
+   int _CRy ; 
+   newline ; 
+   newline ; 
+   newline ; 
+   ; 
+end 

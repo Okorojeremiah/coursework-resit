@@ -1,0 +1,12 @@
+// test_50_25.LPLresitNoMethods
+begin
+   int _P; 
+   int _q; 
+   int S8$k; 
+   int FxTJ7; 
+   printch 71621; 
+   printch _$R7; 
+   newline; 
+   until 0 do
+   done
+end

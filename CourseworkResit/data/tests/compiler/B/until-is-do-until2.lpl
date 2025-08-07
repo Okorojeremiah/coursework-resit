@@ -1,0 +1,21 @@
+//1
+//-2
+//
+
+begin
+   int n;
+
+   n = 4;
+   until !(1 < postdec(3)) do
+      println n;
+   done
+   println n;
+end
+
+method int postdec(int x) begin
+   int temp;
+
+   temp = n;
+   n = n - x;
+   return temp;
+end

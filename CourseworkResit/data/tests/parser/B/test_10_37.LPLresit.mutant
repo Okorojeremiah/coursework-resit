@@ -1,0 +1,10 @@
+// Syntax error on or just before line 9
+begin 
+   newline ; 
+end 
+method int AMjz0UL ( ) 
+   begin 
+   end 
+method int _U ( ) 
+   begin begin 
+   end 

@@ -1,0 +1,9 @@
+// test_20_20.LPLresit
+begin
+   int yFl; 
+   int jM; 
+   printch 0419; 
+end
+method int _8y()
+   begin
+   end

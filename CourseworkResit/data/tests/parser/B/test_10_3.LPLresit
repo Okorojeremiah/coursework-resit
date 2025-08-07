@@ -1,0 +1,10 @@
+// test_10_3.LPLresit
+begin
+   newline; 
+end
+method int j9$S()
+   begin
+   end
+method int _$FUNM()
+   begin
+   end

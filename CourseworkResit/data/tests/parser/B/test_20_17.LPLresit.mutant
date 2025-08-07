@@ -1,0 +1,11 @@
+// Syntax error on or just before line 6
+begin 
+   int dG ; 
+   newline ; 
+end 
+method int ( ) 
+   begin 
+   end 
+method int _VeDw ( ) 
+   begin 
+   end 

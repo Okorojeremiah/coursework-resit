@@ -1,0 +1,13 @@
+// Syntax error on or just before line 9
+begin 
+   int _zCODCR ; 
+   int _VV ; 
+   int g ; 
+   int _2Hwrq ; 
+   int fO ; 
+   int _DUy ; 
+   int _QQfBPI8C _QQfBPI8C ; 
+   newline ; 
+   printch 263 ? 425 : 548 ; 
+   newline ; 
+end 

@@ -1,0 +1,6 @@
+// test_10_37.LPLresitNoMethods
+begin
+   int _Tpq; 
+   int u; 
+   newline; 
+end

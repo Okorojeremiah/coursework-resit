@@ -1,0 +1,14 @@
+//3
+//2
+//1
+//
+
+begin
+   int x;
+
+   x = 3;
+   until !(0 < x) do
+      println x;
+      x = x - 1;
+   done
+end

@@ -1,0 +1,4 @@
+// Syntax error on or just before line 2
+begin begin 
+   _xL = _OA0 ; 
+end 

@@ -1,0 +1,8 @@
+// test_10_39.LPLresit
+begin
+   newline; 
+   newline; 
+end
+method int _i6()
+   begin
+   end

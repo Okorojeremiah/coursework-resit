@@ -1,0 +1,8 @@
+// Syntax error on or just before line 3
+begin 
+   int ; 
+   newline ; 
+end 
+method int _L3hWsBVslX2 ( ) 
+   begin 
+   end 

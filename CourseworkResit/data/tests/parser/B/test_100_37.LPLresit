@@ -1,0 +1,24 @@
+// test_100_37.LPLresit
+begin
+   int _$; 
+   int woMta; 
+   int FB06I; 
+   int _yE; 
+   newline; 
+   print 351; 
+   println 7; 
+   f = _nE; 
+   newline; 
+end
+method int _Xg9v(int _4o)
+   begin
+      int _5mJ1JRTCw; 
+      int FV8zXm; 
+      newline; 
+   end
+method int _B(int qRz8, int _JrJ, int Kt8)
+   begin
+   end
+method int _CQKx9()
+   begin
+   end

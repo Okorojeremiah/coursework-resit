@@ -1,0 +1,9 @@
+// Syntax error on or just before line 3
+begin 
+   _H6 ; 
+   int _wk ; 
+   newline ; 
+   if 52 then 
+   else 
+   fi 
+end 

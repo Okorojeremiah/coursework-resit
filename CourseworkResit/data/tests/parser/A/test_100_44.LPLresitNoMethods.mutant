@@ -1,0 +1,16 @@
+// Syntax error on or just before line 11
+begin 
+   int dap3Y19dfH ; 
+   int RJ ; 
+   _gL = xJ - 44 ; 
+   until 51 do 
+      printch 59 ; 
+      newline ; 
+      newline ; 
+   done 
+   printch - 36 ? - 49 : ! ; 
+   print 73 ? 038 : 3 ; 
+   mVr = ( _2Pb ) ; 
+   newline ; 
+   newline ; 
+end 

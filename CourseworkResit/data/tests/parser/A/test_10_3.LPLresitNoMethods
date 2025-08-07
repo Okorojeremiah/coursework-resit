@@ -1,0 +1,5 @@
+// test_10_3.LPLresitNoMethods
+begin
+   until Xhr do
+   done
+end

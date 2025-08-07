@@ -1,0 +1,9 @@
+// Syntax error on or just before line 6
+begin 
+   int V ; 
+   int _tm5 ; 
+   int t7 ; 
+   XWS ; 
+   newline ; 
+   newline ; 
+end 

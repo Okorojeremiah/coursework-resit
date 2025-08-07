@@ -1,0 +1,12 @@
+// Syntax error on or just before line 10
+begin 
+   int __J ; 
+   println 472287 ; 
+   newline ; 
+   newline ; 
+end 
+method int _$7N7JAsBi_ ( int b$v5fU4c ) 
+   begin 
+method int gv ( int nUAx ) 
+   begin 
+   end 

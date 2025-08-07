@@ -1,0 +1,8 @@
+// test_20_26.LPLresitNoMethods
+begin
+   int e; 
+   int _P14j3sQNLv; 
+   int _Sn71; 
+   print 100; 
+   newline; 
+end

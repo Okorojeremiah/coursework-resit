@@ -1,0 +1,16 @@
+//1
+//2
+//3
+//6
+//
+
+begin
+   println foo(bar(1), bar(2), bar(3));
+end
+
+method int bar(int x) begin
+   println x;
+   return x;
+end
+
+method int foo(int a, int b, int c) begin return a + (b + c); end

@@ -1,0 +1,10 @@
+// Syntax error on or just before line 5
+begin 
+   int _V ; 
+end 
+method int int _ffQMeP ( ) 
+   begin 
+   end 
+method int i ( ) 
+   begin 
+   end 

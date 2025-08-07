@@ -1,0 +1,5 @@
+// test_10_38.LPLresitNoMethods
+begin
+   int _UBrng; 
+   newline; 
+end

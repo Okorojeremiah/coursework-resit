@@ -1,0 +1,9 @@
+// test_20_9.LPLresitNoMethods
+begin
+   if _a then
+   else
+   fi
+   until 8 do
+   done
+   newline; 
+end
